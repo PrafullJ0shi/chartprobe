@@ -1,0 +1,313 @@
+{
+ "chartprobe_version": "0.1.0",
+ "seed": 2026,
+ "charts_requested": 60,
+ "charts": 59,
+ "tasks": 118,
+ "questions_per_chart": 2,
+ "chart_types": [
+  "bar",
+  "hbar",
+  "grouped_bar",
+  "pie",
+  "line"
+ ],
+ "difficulty": "mixed",
+ "images": [
+  {
+   "chart_id": "c2026006078",
+   "image": "charts/c2026006078.png",
+   "sha256": "b997b017dd97fb87d6e18911eaae69efaa3d0e6bf52d0ad38c4a01e7ec78fd7a"
+  },
+  {
+   "chart_id": "c2026006079",
+   "image": "charts/c2026006079.png",
+   "sha256": "4fbad9d23f9a0737713ff31bde892cc780b4f4b7cfdf803e10397d767a3e2f3e"
+  },
+  {
+   "chart_id": "c2026006080",
+   "image": "charts/c2026006080.png",
+   "sha256": "bb19ae50b051de2ec3adf6e20871af2e93864fe05171913ffab3d88ba246408d"
+  },
+  {
+   "chart_id": "c2026006081",
+   "image": "charts/c2026006081.png",
+   "sha256": "b884c6803fe16b30241f972faff8e9fc7a61ed547925a17fb5607f4ed44d5cea"
+  },
+  {
+   "chart_id": "c2026006082",
+   "image": "charts/c2026006082.png",
+   "sha256": "959ba68415536348668428568d84dc668fb98778d970021e80e9d52048a9bb2a"
+  },
+  {
+   "chart_id": "c2026006083",
+   "image": "charts/c2026006083.png",
+   "sha256": "8df777bb0a9fd278a80ce2fcdc22552430ac3e77f5be63be822733b2300c949d"
+  },
+  {
+   "chart_id": "c2026006084",
+   "image": "charts/c2026006084.png",
+   "sha256": "bc77298c67f89d8fe63830d44a9df437ff2961d24675c05f33e7122850dabefc"
+  },
+  {
+   "chart_id": "c2026006085",
+   "image": "charts/c2026006085.png",
+   "sha256": "fbe3ea61ef8f24c2aa3a0e65eb0425fb7a219464320cea8c595c991abab90d2b"
+  },
+  {
+   "chart_id": "c2026006086",
+   "image": "charts/c2026006086.png",
+   "sha256": "2d12af5c712f4bcfc839fae9ed8d859c8eba1419a82883dbb518902fbe60ea75"
+  },
+  {
+   "chart_id": "c2026006087",
+   "image": "charts/c2026006087.png",
+   "sha256": "957ba4a4089bcac98b8a6b7cfdd0586d2ab40e28c6f56db0dcaea1da2dcd2d7d"
+  },
+  {
+   "chart_id": "c2026006088",
+   "image": "charts/c2026006088.png",
+   "sha256": "d6b3fc088e408749ac20840834a929de147be731f64e264fca4ddc37555911ee"
+  },
+  {
+   "chart_id": "c2026006089",
+   "image": "charts/c2026006089.png",
+   "sha256": "862d2d24b22a25955bf7208a8319906707fb16def605a0b6ab3b311fd51d7a7a"
+  },
+  {
+   "chart_id": "c2026006090",
+   "image": "charts/c2026006090.png",
+   "sha256": "ee176e9311f5a5ef0576141fb6b5bdaf50f8b71174648976e9cb43e51053b9f7"
+  },
+  {
+   "chart_id": "c2026006091",
+   "image": "charts/c2026006091.png",
+   "sha256": "ccd82e4d502af65f08f2230c747eaeaf6beb0ddf84e05610c9a7e40cca032fe5"
+  },
+  {
+   "chart_id": "c2026006092",
+   "image": "charts/c2026006092.png",
+   "sha256": "7b9e10a2302eaff1aceae461600bdd9d3e3f5fb70dcc4d8aa8c51a60435424cd"
+  },
+  {
+   "chart_id": "c2026006093",
+   "image": "charts/c2026006093.png",
+   "sha256": "5276f9b1a2b2c7c1f65ff93de65d80c7c89fd58fab0f195bdf698734ac983cfd"
+  },
+  {
+   "chart_id": "c2026006094",
+   "image": "charts/c2026006094.png",
+   "sha256": "446520f89e453918eccf9245b72d88e926ae55630138800be0fb793dc374ba77"
+  },
+  {
+   "chart_id": "c2026006095",
+   "image": "charts/c2026006095.png",
+   "sha256": "7954b2b832fae69d7199a63c0e799e8b322c866a0ffcb3e5f839168e0f1d8afb"
+  },
+  {
+   "chart_id": "c2026006097",
+   "image": "charts/c2026006097.png",
+   "sha256": "75cf64cc002cfccbe2e315ef96a4957727891d9d35f729abda5da938b3a00752"
+  },
+  {
+   "chart_id": "c2026006098",
+   "image": "charts/c2026006098.png",
+   "sha256": "8b40487272447c4bfa9c00a32268305b70dcc835e29da860f37e34d64ccfbcfe"
+  },
+  {
+   "chart_id": "c2026006099",
+   "image": "charts/c2026006099.png",
+   "sha256": "234d81142cd7996c3286b27fa5b19119e1930139d8340df6c4849b5af8ae8f4c"
+  },
+  {
+   "chart_id": "c2026006100",
+   "image": "charts/c2026006100.png",
+   "sha256": "b2018ce57cda7e208b149676872a09f9293534c11d3ab6f1490d2b63f6d39a72"
+  },
+  {
+   "chart_id": "c2026006101",
+   "image": "charts/c2026006101.png",
+   "sha256": "eb1868de835f71b5819b2c917b7f41b82c5740377a7f4345f45186884b606f2f"
+  },
+  {
+   "chart_id": "c2026006102",
+   "image": "charts/c2026006102.png",
+   "sha256": "4408396089886a8aef3c77a4b920fee3dcf80624e9e767c5d726991770bc8aac"
+  },
+  {
+   "chart_id": "c2026006103",
+   "image": "charts/c2026006103.png",
+   "sha256": "7a4e425767361502c99ebbc849b8a61562a9c8d087b45d65552169cb6020475d"
+  },
+  {
+   "chart_id": "c2026006104",
+   "image": "charts/c2026006104.png",
+   "sha256": "a3ec716bf50b64870f0f5747b9019fb7e0e35431c54a55f0c05b74ea73fe0e10"
+  },
+  {
+   "chart_id": "c2026006105",
+   "image": "charts/c2026006105.png",
+   "sha256": "f34a58a67ef3ce953aa8261793e46fc5f60e02d6b13f00446ea38a13216064b2"
+  },
+  {
+   "chart_id": "c2026006106",
+   "image": "charts/c2026006106.png",
+   "sha256": "4c71688f6971df146c194c0ab8ca99042602a29d06650263f256dd87b8bd17e5"
+  },
+  {
+   "chart_id": "c2026006107",
+   "image": "charts/c2026006107.png",
+   "sha256": "cea01d0a3c7a553de913931e7247e9b7d804e25d59f5fed6f8aa025a0f6d89eb"
+  },
+  {
+   "chart_id": "c2026006108",
+   "image": "charts/c2026006108.png",
+   "sha256": "84382061223a3d246cecbdff01a7e998ea10ee96030568022edeb2d43ce89007"
+  },
+  {
+   "chart_id": "c2026006109",
+   "image": "charts/c2026006109.png",
+   "sha256": "f8a33553d2003c674ce2a6110506b185e2e0a81b970d48bd60e7dc0468e335db"
+  },
+  {
+   "chart_id": "c2026006110",
+   "image": "charts/c2026006110.png",
+   "sha256": "a1f9ecde783ab3d2d5ee63728a2b1327a87e5ab5593a6188cc5623a02fb9ba7c"
+  },
+  {
+   "chart_id": "c2026006111",
+   "image": "charts/c2026006111.png",
+   "sha256": "c62deea8ed9bef4210c7ce903d001225e8d9ff07d610573676ba7aa6308be0db"
+  },
+  {
+   "chart_id": "c2026006112",
+   "image": "charts/c2026006112.png",
+   "sha256": "b8d32d77b111089f5f23cb8eaa3bceacecfea7ff03f2aa3083a2f127ec2c7a25"
+  },
+  {
+   "chart_id": "c2026006113",
+   "image": "charts/c2026006113.png",
+   "sha256": "56f582869bdd3e3ab035dde79c116fcf3869f3de5cd6dc43ea78d33eea3e9464"
+  },
+  {
+   "chart_id": "c2026006114",
+   "image": "charts/c2026006114.png",
+   "sha256": "15e7b4b707912b342b789f0f8a87fb242cd5117eecdf45bbf1473875963ca7a0"
+  },
+  {
+   "chart_id": "c2026006115",
+   "image": "charts/c2026006115.png",
+   "sha256": "41f2afdf9a5622cb57fccfd67ec8e4cede18935f65738c7cf2c151d4d72fb79a"
+  },
+  {
+   "chart_id": "c2026006116",
+   "image": "charts/c2026006116.png",
+   "sha256": "75e0015220a5da07344733a5ac4d624c2417b3811919cf2a0da6983aaf20ccb6"
+  },
+  {
+   "chart_id": "c2026006117",
+   "image": "charts/c2026006117.png",
+   "sha256": "77d8675cd2299af9ae62e10a7b177e42007029504ac3e03e721a6af9de56862e"
+  },
+  {
+   "chart_id": "c2026006118",
+   "image": "charts/c2026006118.png",
+   "sha256": "da7d68755273a2a410c43507dfb4bdfae29fc33c31af40070b4278e5ed97d7ab"
+  },
+  {
+   "chart_id": "c2026006119",
+   "image": "charts/c2026006119.png",
+   "sha256": "b6cbc404fc33fea194f1012ca260fe2e376676cd52a868515042269d806e81af"
+  },
+  {
+   "chart_id": "c2026006120",
+   "image": "charts/c2026006120.png",
+   "sha256": "1f94f54c09b5f4ebddf15c1aa662761861717aec59c60e2fb13e8b35fc2e9266"
+  },
+  {
+   "chart_id": "c2026006121",
+   "image": "charts/c2026006121.png",
+   "sha256": "9a7a3611b6f8983f654898ef04488c91b2d2246a65e5c966d1c16ee256a29f7b"
+  },
+  {
+   "chart_id": "c2026006122",
+   "image": "charts/c2026006122.png",
+   "sha256": "d7223476b6e221579af0c2b9b2a49c8e4ab2e5ec82e8d97a92baedc4d9478f02"
+  },
+  {
+   "chart_id": "c2026006123",
+   "image": "charts/c2026006123.png",
+   "sha256": "ec589f7cff156ead073b3d95eb3a198862e9a8cb848ab02a9856db7b15667f95"
+  },
+  {
+   "chart_id": "c2026006124",
+   "image": "charts/c2026006124.png",
+   "sha256": "5e2c7f58a5450313f3e05bde46bd8fac5554d6264f2e2a4509982ac703df4638"
+  },
+  {
+   "chart_id": "c2026006125",
+   "image": "charts/c2026006125.png",
+   "sha256": "39e452fa5bda8e2c64e1d655a60d9ad4d5ebfe55cfd43f130c5aa348173c9de0"
+  },
+  {
+   "chart_id": "c2026006126",
+   "image": "charts/c2026006126.png",
+   "sha256": "f137103846b79853213f4780f18d006be27a83b2977a8ddb4d54b9879c780ca4"
+  },
+  {
+   "chart_id": "c2026006127",
+   "image": "charts/c2026006127.png",
+   "sha256": "dacda1d098034fa48b970ec4988ab97c25e25f4358250149e49752dad6bfe9e8"
+  },
+  {
+   "chart_id": "c2026006128",
+   "image": "charts/c2026006128.png",
+   "sha256": "e585232756c6a5953c86820e4e4b11be8b75bf0b398af3c9f11ef915fdd4683d"
+  },
+  {
+   "chart_id": "c2026006129",
+   "image": "charts/c2026006129.png",
+   "sha256": "26dbb6d95fbe697e4c7cec435b09199be1bbc959914ddf0fa7f9546ee3086cd1"
+  },
+  {
+   "chart_id": "c2026006130",
+   "image": "charts/c2026006130.png",
+   "sha256": "baa7f283741d741088f06a671cc7e4dddf105bad43e7f4a3ffe05d8d5e0bd7e4"
+  },
+  {
+   "chart_id": "c2026006131",
+   "image": "charts/c2026006131.png",
+   "sha256": "14317f9ca4edca89329b428b0004cce304afa6439bb60568a947702eb29439b5"
+  },
+  {
+   "chart_id": "c2026006132",
+   "image": "charts/c2026006132.png",
+   "sha256": "3d66230887dc62ef4e51fc410858b03f6261d35fcf8a6f9b71f0ee6880377670"
+  },
+  {
+   "chart_id": "c2026006133",
+   "image": "charts/c2026006133.png",
+   "sha256": "e68874c6e5044c0688dffb96a5e9f8ad04cdcc7ebfe2e7a2000f130273ddfc0a"
+  },
+  {
+   "chart_id": "c2026006134",
+   "image": "charts/c2026006134.png",
+   "sha256": "456f4ac471de3a506e8255681e4be99af98818d6063f3754b155af0ed8818498"
+  },
+  {
+   "chart_id": "c2026006135",
+   "image": "charts/c2026006135.png",
+   "sha256": "900084e5435a7ceea51ab9a49b13481c0fc16f6bedfbce63f1a28ac38c6a8816"
+  },
+  {
+   "chart_id": "c2026006136",
+   "image": "charts/c2026006136.png",
+   "sha256": "9058a70d7588564d3f8b36a141163ad99de69168d70781fdbfd19cac36e07cbc"
+  },
+  {
+   "chart_id": "c2026006137",
+   "image": "charts/c2026006137.png",
+   "sha256": "ad9d4e0414573bc4fdbc7ac0bc845cee27488d4043309ed22cf3750db76ffcc1"
+  }
+ ]
+}

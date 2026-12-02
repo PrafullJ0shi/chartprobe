@@ -1,0 +1,99 @@
+{
+ "spec": {
+  "id": "c2026006136",
+  "chart_type": "grouped_bar",
+  "difficulty": "hard",
+  "title": "Library loans by genre",
+  "unit": "loans",
+  "x_name": "genre",
+  "categories": [
+   "Art",
+   "Poetry",
+   "Music",
+   "Cooking",
+   "Maths",
+   "History",
+   "Science"
+  ],
+  "series": [
+   {
+    "name": "2024",
+    "values": [
+     54,
+     104,
+     44,
+     93,
+     70,
+     80,
+     33
+    ]
+   },
+   {
+    "name": "2025",
+    "values": [
+     41,
+     24,
+     80,
+     89,
+     59,
+     100,
+     17
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "muted",
+   "colors": [
+    "#55A868",
+    "#C44E52",
+    "#8172B3",
+    "#937860",
+    "#DA8BC3",
+    "#8C8C8C",
+    "#4C72B0",
+    "#DD8452"
+   ],
+   "background": "#EEF2F6",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans Mono",
+   "font_size": 12,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006136
+ },
+ "meta": {
+  "chart_type": "grouped_bar",
+  "n": 7,
+  "series": [
+   {
+    "name": "2024",
+    "color": "#55A868"
+   },
+   {
+    "name": "2025",
+    "color": "#C44E52"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 120.0
+  },
+  "width": 640,
+  "height": 420,
+  "plot_box": [
+   70,
+   50,
+   621,
+   315
+  ]
+ }
+}

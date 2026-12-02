@@ -1,0 +1,99 @@
+{
+ "spec": {
+  "id": "c2026006122",
+  "chart_type": "grouped_bar",
+  "difficulty": "hard",
+  "title": "Monthly rainfall",
+  "unit": "mm",
+  "x_name": "month",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul"
+  ],
+  "series": [
+   {
+    "name": "2024",
+    "values": [
+     85,
+     157,
+     122,
+     27,
+     113,
+     103,
+     76
+    ]
+   },
+   {
+    "name": "2025",
+    "values": [
+     162,
+     169,
+     145,
+     122,
+     67,
+     75,
+     34
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628",
+    "#F781BF",
+    "#17BECF"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans Mono",
+   "font_size": 11,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006122
+ },
+ "meta": {
+  "chart_type": "grouped_bar",
+  "n": 7,
+  "series": [
+   {
+    "name": "2024",
+    "color": "#E41A1C"
+   },
+   {
+    "name": "2025",
+    "color": "#377EB8"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 200.0
+  },
+  "width": 540,
+  "height": 414,
+  "plot_box": [
+   59,
+   50,
+   524,
+   310
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "spec": {
+  "id": "c2026006124",
+  "chart_type": "pie",
+  "difficulty": "hard",
+  "title": "Support tickets by team",
+  "unit": "percent",
+  "x_name": "team",
+  "categories": [
+   "Sales",
+   "Legal",
+   "Network",
+   "Mobile",
+   "Email",
+   "Web"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     18,
+     32,
+     6,
+     9,
+     13,
+     22
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B"
+   ],
+   "background": "#EEF2F6",
+   "grid": false,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 10,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006124
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 6,
+  "series": [
+   {
+    "name": "Sales",
+    "color": "#6B4C9A"
+   },
+   {
+    "name": "Legal",
+    "color": "#2A9D8F"
+   },
+   {
+    "name": "Network",
+    "color": "#8D5A3B"
+   },
+   {
+    "name": "Mobile",
+    "color": "#5A6B7B"
+   },
+   {
+    "name": "Email",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Web",
+    "color": "#C0504D"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Sales": "#6B4C9A",
+   "Legal": "#2A9D8F",
+   "Network": "#8D5A3B",
+   "Mobile": "#5A6B7B",
+   "Email": "#1F4E79",
+   "Web": "#C0504D"
+  },
+  "width": 600,
+  "height": 460,
+  "plot_box": [
+   115,
+   55,
+   497,
+   437
+  ]
+ }
+}

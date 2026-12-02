@@ -1,0 +1,77 @@
+{
+ "spec": {
+  "id": "c2026006109",
+  "chart_type": "hbar",
+  "difficulty": "easy",
+  "title": "Library loans by genre",
+  "unit": "loans",
+  "x_name": "genre",
+  "categories": [
+   "Crime",
+   "Cooking",
+   "Science",
+   "Poetry"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     93,
+     560,
+     235,
+     454
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "muted",
+   "colors": [
+    "#8172B3",
+    "#937860",
+    "#DA8BC3",
+    "#8C8C8C",
+    "#4C72B0",
+    "#DD8452",
+    "#55A868",
+    "#C44E52"
+   ],
+   "background": "#F6F6F2",
+   "grid": false,
+   "value_labels": true,
+   "font": "DejaVu Sans",
+   "font_size": 10,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006109
+ },
+ "meta": {
+  "chart_type": "hbar",
+  "n": 4,
+  "series": [
+   {
+    "name": "value",
+    "color": "#8172B3"
+   }
+  ],
+  "orientation": "horizontal",
+  "value_axis": {
+   "min": 0,
+   "max": 800.0
+  },
+  "width": 600,
+  "height": 460,
+  "plot_box": [
+   120,
+   55,
+   582,
+   382
+  ]
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "spec": {
+  "id": "c2026006078",
+  "chart_type": "line",
+  "difficulty": "easy",
+  "title": "Attendance by weekday",
+  "unit": "visitors",
+  "x_name": "day",
+  "categories": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     218,
+     191,
+     105,
+     123,
+     72
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442",
+    "#000000"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 9,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006078
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 5,
+  "series": [
+   {
+    "name": "value",
+    "color": "#0072B2"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 50.0,
+   "max": 250.0
+  },
+  "width": 814,
+  "height": 440,
+  "plot_box": [
+   90,
+   53,
+   790,
+   365
+  ]
+ }
+}

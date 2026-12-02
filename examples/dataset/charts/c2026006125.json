@@ -1,0 +1,81 @@
+{
+ "spec": {
+  "id": "c2026006125",
+  "chart_type": "bar",
+  "difficulty": "medium",
+  "title": "Support tickets by team",
+  "unit": "tickets",
+  "x_name": "team",
+  "categories": [
+   "Data",
+   "Access",
+   "Hardware",
+   "Sales",
+   "Email",
+   "Legal"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     275,
+     72,
+     185,
+     242,
+     344,
+     412
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 12,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 110,
+   "spines": false,
+   "legend": "below"
+  },
+  "seed": 2026006125
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 6,
+  "series": [
+   {
+    "name": "value",
+    "color": "#1F4E79"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 500.0
+  },
+  "width": 814,
+  "height": 440,
+  "plot_box": [
+   90,
+   53,
+   790,
+   365
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "spec": {
+  "id": "c2026006082",
+  "chart_type": "hbar",
+  "difficulty": "hard",
+  "title": "Support tickets by team",
+  "unit": "tickets",
+  "x_name": "team",
+  "categories": [
+   "Web",
+   "Billing",
+   "Access",
+   "Payroll",
+   "Sales",
+   "Hardware",
+   "Email",
+   "Data",
+   "Legal",
+   "Mobile",
+   "Network"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     290,
+     193,
+     172,
+     342,
+     140,
+     54,
+     361,
+     308,
+     90,
+     109,
+     77
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442",
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#CC79A7"
+   ],
+   "background": "#FFFFFF",
+   "grid": false,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 12,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006082
+ },
+ "meta": {
+  "chart_type": "hbar",
+  "n": 11,
+  "series": [
+   {
+    "name": "value",
+    "color": "#56B4E9"
+   }
+  ],
+  "orientation": "horizontal",
+  "value_axis": {
+   "min": 0,
+   "max": 500.0
+  },
+  "width": 600,
+  "height": 460,
+  "plot_box": [
+   120,
+   55,
+   582,
+   382
+  ]
+ }
+}

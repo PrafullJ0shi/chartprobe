@@ -1,0 +1,79 @@
+{
+ "spec": {
+  "id": "c2026006118",
+  "chart_type": "bar",
+  "difficulty": "medium",
+  "title": "Support tickets by team",
+  "unit": "tickets",
+  "x_name": "team",
+  "categories": [
+   "Payroll",
+   "Mobile",
+   "Web",
+   "Email",
+   "Sales"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     213,
+     41,
+     67,
+     201,
+     137
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 9,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006118
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 5,
+  "series": [
+   {
+    "name": "value",
+    "color": "#6B4C9A"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 250.0
+  },
+  "width": 666,
+  "height": 360,
+  "plot_box": [
+   73,
+   43,
+   646,
+   299
+  ]
+ }
+}

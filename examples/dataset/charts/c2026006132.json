@@ -1,0 +1,81 @@
+{
+ "spec": {
+  "id": "c2026006132",
+  "chart_type": "line",
+  "difficulty": "easy",
+  "title": "Quarterly revenue",
+  "unit": "thousand dollars",
+  "x_name": "quarter",
+  "categories": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     138,
+     175,
+     39,
+     85,
+     71,
+     99
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#984EA3",
+    "#FF7F00",
+    "#A65628",
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A"
+   ],
+   "background": "#F6F6F2",
+   "grid": false,
+   "value_labels": false,
+   "font": "DejaVu Serif",
+   "font_size": 9,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 90,
+   "spines": false,
+   "legend": "below"
+  },
+  "seed": 2026006132
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 6,
+  "series": [
+   {
+    "name": "value",
+    "color": "#984EA3"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0.0,
+   "max": 200.0
+  },
+  "width": 630,
+  "height": 396,
+  "plot_box": [
+   69,
+   48,
+   611,
+   329
+  ]
+ }
+}

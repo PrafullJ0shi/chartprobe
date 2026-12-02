@@ -1,0 +1,81 @@
+{
+ "spec": {
+  "id": "c2026006116",
+  "chart_type": "line",
+  "difficulty": "medium",
+  "title": "Crop yield per hectare",
+  "unit": "tonnes",
+  "x_name": "year",
+  "categories": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     2.0,
+     1.6,
+     1.3,
+     1.4,
+     2.2,
+     1.5
+    ]
+   }
+  ],
+  "decimals": 1,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D"
+   ],
+   "background": "#EEF2F6",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans",
+   "font_size": 9,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006116
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 6,
+  "series": [
+   {
+    "name": "value",
+    "color": "#4F8A4B"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 1.0,
+   "max": 2.5
+  },
+  "width": 630,
+  "height": 396,
+  "plot_box": [
+   69,
+   48,
+   611,
+   329
+  ]
+ }
+}

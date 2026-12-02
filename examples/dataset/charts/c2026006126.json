@@ -1,0 +1,98 @@
+{
+ "spec": {
+  "id": "c2026006126",
+  "chart_type": "pie",
+  "difficulty": "easy",
+  "title": "Average commute time",
+  "unit": "percent",
+  "x_name": "mode",
+  "categories": [
+   "Car",
+   "Walking",
+   "Taxi",
+   "Train",
+   "Tram"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     5,
+     15,
+     23,
+     36,
+     21
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 11,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006126
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 5,
+  "series": [
+   {
+    "name": "Car",
+    "color": "#5A6B7B"
+   },
+   {
+    "name": "Walking",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Taxi",
+    "color": "#C0504D"
+   },
+   {
+    "name": "Train",
+    "color": "#4F8A4B"
+   },
+   {
+    "name": "Tram",
+    "color": "#B8860B"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Car": "#5A6B7B",
+   "Walking": "#1F4E79",
+   "Taxi": "#C0504D",
+   "Train": "#4F8A4B",
+   "Tram": "#B8860B"
+  },
+  "width": 770,
+  "height": 484,
+  "plot_box": [
+   192,
+   58,
+   594,
+   460
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "spec": {
+  "id": "c2026006133",
+  "chart_type": "pie",
+  "difficulty": "easy",
+  "title": "Support tickets by team",
+  "unit": "percent",
+  "x_name": "team",
+  "categories": [
+   "Email",
+   "Web",
+   "Security",
+   "Billing"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     41,
+     8,
+     31,
+     20
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442",
+    "#000000",
+    "#0072B2"
+   ],
+   "background": "#FFFFFF",
+   "grid": false,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 12,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006133
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 4,
+  "series": [
+   {
+    "name": "Email",
+    "color": "#E69F00"
+   },
+   {
+    "name": "Web",
+    "color": "#009E73"
+   },
+   {
+    "name": "Security",
+    "color": "#CC79A7"
+   },
+   {
+    "name": "Billing",
+    "color": "#56B4E9"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Email": "#E69F00",
+   "Web": "#009E73",
+   "Security": "#CC79A7",
+   "Billing": "#56B4E9"
+  },
+  "width": 704,
+  "height": 462,
+  "plot_box": [
+   167,
+   55,
+   551,
+   439
+  ]
+ }
+}

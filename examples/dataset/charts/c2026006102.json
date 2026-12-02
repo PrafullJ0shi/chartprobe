@@ -1,0 +1,83 @@
+{
+ "spec": {
+  "id": "c2026006102",
+  "chart_type": "hbar",
+  "difficulty": "medium",
+  "title": "Average commute time",
+  "unit": "minutes",
+  "x_name": "mode",
+  "categories": [
+   "Rail",
+   "Bus",
+   "Carpool",
+   "Tram",
+   "Walking",
+   "Taxi",
+   "Bicycle"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     14.0,
+     31.5,
+     22.7,
+     12.4,
+     19.8,
+     34.5,
+     8.8
+    ]
+   }
+  ],
+  "decimals": 1,
+  "style": {
+   "palette": "muted",
+   "colors": [
+    "#8C8C8C",
+    "#4C72B0",
+    "#DD8452",
+    "#55A868",
+    "#C44E52",
+    "#8172B3",
+    "#937860",
+    "#DA8BC3"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Serif",
+   "font_size": 12,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 110,
+   "spines": false,
+   "legend": "below"
+  },
+  "seed": 2026006102
+ },
+ "meta": {
+  "chart_type": "hbar",
+  "n": 7,
+  "series": [
+   {
+    "name": "value",
+    "color": "#8C8C8C"
+   }
+  ],
+  "orientation": "horizontal",
+  "value_axis": {
+   "min": 0,
+   "max": 40.0
+  },
+  "width": 814,
+  "height": 440,
+  "plot_box": [
+   163,
+   53,
+   790,
+   365
+  ]
+ }
+}

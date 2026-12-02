@@ -1,0 +1,99 @@
+{
+ "spec": {
+  "id": "c2026006106",
+  "chart_type": "line",
+  "difficulty": "hard",
+  "title": "Attendance by weekday",
+  "unit": "visitors",
+  "x_name": "day",
+  "categories": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat",
+   "Sun"
+  ],
+  "series": [
+   {
+    "name": "Men",
+    "values": [
+     137,
+     256,
+     292,
+     278,
+     221,
+     266,
+     307
+    ]
+   },
+   {
+    "name": "Women",
+    "values": [
+     79,
+     296,
+     275,
+     144,
+     263,
+     205,
+     104
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Serif",
+   "font_size": 9,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006106
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 7,
+  "series": [
+   {
+    "name": "Men",
+    "color": "#F781BF"
+   },
+   {
+    "name": "Women",
+    "color": "#17BECF"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 50.0,
+   "max": 350.0
+  },
+  "width": 770,
+  "height": 484,
+  "plot_box": [
+   85,
+   58,
+   747,
+   363
+  ]
+ }
+}

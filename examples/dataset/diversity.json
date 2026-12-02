@@ -1,0 +1,109 @@
+{
+ "tasks": 118,
+ "charts": 59,
+ "by_chart_type": {
+  "line": 32,
+  "hbar": 24,
+  "bar": 26,
+  "grouped_bar": 14,
+  "pie": 22
+ },
+ "by_difficulty": {
+  "easy": 40,
+  "hard": 40,
+  "medium": 38
+ },
+ "by_question_type": {
+  "biggest_drop": 6,
+  "count_above": 18,
+  "compare": 25,
+  "argmin": 15,
+  "value": 20,
+  "second_max": 11,
+  "argmax": 12,
+  "series_compare": 1,
+  "biggest_rise": 2,
+  "total": 3,
+  "difference": 5
+ },
+ "by_answer_type": {
+  "category": 47,
+  "integer": 18,
+  "yesno": 25,
+  "number": 28
+ },
+ "categories_per_chart": {
+  "4": 8,
+  "5": 9,
+  "6": 15,
+  "7": 15,
+  "8": 7,
+  "10": 1,
+  "11": 2,
+  "12": 2
+ },
+ "style": {
+  "palette": {
+   "cvd": 13,
+   "bright": 16,
+   "ink": 20,
+   "muted": 10
+  },
+  "font": {
+   "DejaVu Sans": 24,
+   "DejaVu Sans Mono": 19,
+   "DejaVu Serif": 16
+  },
+  "background": {
+   "#F6F6F2": 22,
+   "#EEF2F6": 15,
+   "#FFFFFF": 22
+  },
+  "grid": {
+   "True": 41,
+   "False": 18
+  },
+  "value_labels": {
+   "False": 37,
+   "True": 22
+  },
+  "spines": {
+   "True": 51,
+   "False": 8
+  },
+  "dpi": {
+   "110": 19,
+   "90": 20,
+   "100": 20
+  },
+  "figsize": {
+   "(7.4, 4.0)": 13,
+   "(6.0, 4.6)": 15,
+   "(6.4, 4.2)": 17,
+   "(7.0, 4.4)": 14
+  }
+ },
+ "yes_no_balance": {
+  "yes": 8,
+  "no": 17
+ },
+ "extreme_answer_position": {
+  "0": 3,
+  "1": 5,
+  "2": 4,
+  "3": 5,
+  "4": 3,
+  "5": 1,
+  "6": 5,
+  "8": 1
+ },
+ "unique_images": 59,
+ "duplicate_images": 0,
+ "unique_questions": 104,
+ "normalised_entropy": {
+  "chart_type": 0.98,
+  "question_type": 0.884,
+  "difficulty": 1.0,
+  "categories_per_chart": 0.868
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "spec": {
+  "id": "c2026006100",
+  "chart_type": "pie",
+  "difficulty": "hard",
+  "title": "Quarterly revenue",
+  "unit": "percent",
+  "x_name": "quarter",
+  "categories": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     44,
+     7,
+     7,
+     10,
+     5,
+     15,
+     12
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B"
+   ],
+   "background": "#EEF2F6",
+   "grid": false,
+   "value_labels": false,
+   "font": "DejaVu Sans Mono",
+   "font_size": 12,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006100
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 7,
+  "series": [
+   {
+    "name": "Q1",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Q2",
+    "color": "#C0504D"
+   },
+   {
+    "name": "Q3",
+    "color": "#4F8A4B"
+   },
+   {
+    "name": "Q4",
+    "color": "#B8860B"
+   },
+   {
+    "name": "Q5",
+    "color": "#6B4C9A"
+   },
+   {
+    "name": "Q6",
+    "color": "#2A9D8F"
+   },
+   {
+    "name": "Q7",
+    "color": "#8D5A3B"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Q1": "#1F4E79",
+   "Q2": "#C0504D",
+   "Q3": "#4F8A4B",
+   "Q4": "#B8860B",
+   "Q5": "#6B4C9A",
+   "Q6": "#2A9D8F",
+   "Q7": "#8D5A3B"
+  },
+  "width": 660,
+  "height": 506,
+  "plot_box": [
+   127,
+   61,
+   547,
+   481
+  ]
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "spec": {
+  "id": "c2026006104",
+  "chart_type": "grouped_bar",
+  "difficulty": "easy",
+  "title": "Energy use by appliance",
+  "unit": "kWh",
+  "x_name": "appliance",
+  "categories": [
+   "Cooker",
+   "Kettle",
+   "Fridge",
+   "Lights"
+  ],
+  "series": [
+   {
+    "name": "Year A",
+    "values": [
+     74,
+     60,
+     64,
+     31
+    ]
+   },
+   {
+    "name": "Year B",
+    "values": [
+     58,
+     50,
+     78,
+     11
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628",
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C",
+    "#377EB8"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans",
+   "font_size": 11,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006104
+ },
+ "meta": {
+  "chart_type": "grouped_bar",
+  "n": 4,
+  "series": [
+   {
+    "name": "Year A",
+    "color": "#4DAF4A"
+   },
+   {
+    "name": "Year B",
+    "color": "#984EA3"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 100.0
+  },
+  "width": 600,
+  "height": 460,
+  "plot_box": [
+   66,
+   55,
+   582,
+   345
+  ]
+ }
+}

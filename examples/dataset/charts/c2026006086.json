@@ -1,0 +1,105 @@
+{
+ "spec": {
+  "id": "c2026006086",
+  "chart_type": "pie",
+  "difficulty": "hard",
+  "title": "Library loans by genre",
+  "unit": "percent",
+  "x_name": "genre",
+  "categories": [
+   "Law",
+   "Maths",
+   "Travel",
+   "History",
+   "Art",
+   "Poetry"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     9,
+     25,
+     29,
+     17,
+     6,
+     14
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans",
+   "font_size": 9,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006086
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 6,
+  "series": [
+   {
+    "name": "Law",
+    "color": "#5A6B7B"
+   },
+   {
+    "name": "Maths",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Travel",
+    "color": "#C0504D"
+   },
+   {
+    "name": "History",
+    "color": "#4F8A4B"
+   },
+   {
+    "name": "Art",
+    "color": "#B8860B"
+   },
+   {
+    "name": "Poetry",
+    "color": "#6B4C9A"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Law": "#5A6B7B",
+   "Maths": "#1F4E79",
+   "Travel": "#C0504D",
+   "History": "#4F8A4B",
+   "Art": "#B8860B",
+   "Poetry": "#6B4C9A"
+  },
+  "width": 814,
+  "height": 440,
+  "plot_box": [
+   233,
+   53,
+   598,
+   418
+  ]
+ }
+}

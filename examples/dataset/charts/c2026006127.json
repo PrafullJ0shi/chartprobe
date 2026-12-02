@@ -1,0 +1,83 @@
+{
+ "spec": {
+  "id": "c2026006127",
+  "chart_type": "line",
+  "difficulty": "medium",
+  "title": "Survey: favourite fruit",
+  "unit": "votes",
+  "x_name": "year",
+  "categories": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     130,
+     105,
+     114,
+     167,
+     99,
+     93,
+     74
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442",
+    "#000000",
+    "#0072B2"
+   ],
+   "background": "#FFFFFF",
+   "grid": false,
+   "value_labels": false,
+   "font": "DejaVu Sans Mono",
+   "font_size": 12,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006127
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 7,
+  "series": [
+   {
+    "name": "value",
+    "color": "#E69F00"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 50.0,
+   "max": 200.0
+  },
+  "width": 740,
+  "height": 400,
+  "plot_box": [
+   81,
+   48,
+   718,
+   332
+  ]
+ }
+}

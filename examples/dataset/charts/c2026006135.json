@@ -1,0 +1,85 @@
+{
+ "spec": {
+  "id": "c2026006135",
+  "chart_type": "line",
+  "difficulty": "medium",
+  "title": "Support tickets by team",
+  "unit": "tickets",
+  "x_name": "year",
+  "categories": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     162,
+     91,
+     139,
+     98,
+     146,
+     71,
+     79,
+     109
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans",
+   "font_size": 12,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006135
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 8,
+  "series": [
+   {
+    "name": "value",
+    "color": "#000000"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 60.0,
+   "max": 180.0
+  },
+  "width": 704,
+  "height": 462,
+  "plot_box": [
+   77,
+   55,
+   683,
+   383
+  ]
+ }
+}

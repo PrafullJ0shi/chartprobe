@@ -1,0 +1,83 @@
+{
+ "spec": {
+  "id": "c2026006098",
+  "chart_type": "bar",
+  "difficulty": "medium",
+  "title": "Library loans by genre",
+  "unit": "loans",
+  "x_name": "genre",
+  "categories": [
+   "Maths",
+   "Fiction",
+   "Comics",
+   "Poetry",
+   "Law",
+   "Travel",
+   "Crime"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     34,
+     69,
+     153,
+     93,
+     181,
+     47,
+     205
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "muted",
+   "colors": [
+    "#C44E52",
+    "#8172B3",
+    "#937860",
+    "#DA8BC3",
+    "#8C8C8C",
+    "#4C72B0",
+    "#DD8452",
+    "#55A868"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 10,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006098
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 7,
+  "series": [
+   {
+    "name": "value",
+    "color": "#C44E52"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 250.0
+  },
+  "width": 540,
+  "height": 414,
+  "plot_box": [
+   59,
+   50,
+   524,
+   344
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "spec": {
+  "id": "c2026006087",
+  "chart_type": "pie",
+  "difficulty": "hard",
+  "title": "Attendance by weekday",
+  "unit": "percent",
+  "x_name": "day",
+  "categories": [
+   "Mon",
+   "Tue",
+   "Wed",
+   "Thu",
+   "Fri",
+   "Sat"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     9,
+     30,
+     6,
+     27,
+     16,
+     12
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#FF7F00",
+    "#A65628",
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Serif",
+   "font_size": 10,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006087
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 6,
+  "series": [
+   {
+    "name": "Mon",
+    "color": "#FF7F00"
+   },
+   {
+    "name": "Tue",
+    "color": "#A65628"
+   },
+   {
+    "name": "Wed",
+    "color": "#F781BF"
+   },
+   {
+    "name": "Thu",
+    "color": "#17BECF"
+   },
+   {
+    "name": "Fri",
+    "color": "#E41A1C"
+   },
+   {
+    "name": "Sat",
+    "color": "#377EB8"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Mon": "#FF7F00",
+   "Tue": "#A65628",
+   "Wed": "#F781BF",
+   "Thu": "#17BECF",
+   "Fri": "#E41A1C",
+   "Sat": "#377EB8"
+  },
+  "width": 700,
+  "height": 440,
+  "plot_box": [
+   174,
+   53,
+   540,
+   418
+  ]
+ }
+}

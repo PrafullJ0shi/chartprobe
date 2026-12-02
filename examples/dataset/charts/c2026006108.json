@@ -1,0 +1,98 @@
+{
+ "spec": {
+  "id": "c2026006108",
+  "chart_type": "pie",
+  "difficulty": "easy",
+  "title": "Support tickets by team",
+  "unit": "percent",
+  "x_name": "team",
+  "categories": [
+   "Mobile",
+   "Access",
+   "Hardware",
+   "Web",
+   "Data"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     22,
+     8,
+     12,
+     45,
+     13
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 11,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006108
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 5,
+  "series": [
+   {
+    "name": "Mobile",
+    "color": "#2A9D8F"
+   },
+   {
+    "name": "Access",
+    "color": "#8D5A3B"
+   },
+   {
+    "name": "Hardware",
+    "color": "#5A6B7B"
+   },
+   {
+    "name": "Web",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Data",
+    "color": "#C0504D"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Mobile": "#2A9D8F",
+   "Access": "#8D5A3B",
+   "Hardware": "#5A6B7B",
+   "Web": "#1F4E79",
+   "Data": "#C0504D"
+  },
+  "width": 576,
+  "height": 378,
+  "plot_box": [
+   137,
+   45,
+   451,
+   359
+  ]
+ }
+}

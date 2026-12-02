@@ -1,0 +1,105 @@
+{
+ "spec": {
+  "id": "c2026006130",
+  "chart_type": "pie",
+  "difficulty": "hard",
+  "title": "Support tickets by team",
+  "unit": "percent",
+  "x_name": "team",
+  "categories": [
+   "Billing",
+   "Security",
+   "Network",
+   "Legal",
+   "Email",
+   "Access"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     4,
+     17,
+     36,
+     14,
+     20,
+     9
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 9,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006130
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 6,
+  "series": [
+   {
+    "name": "Billing",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Security",
+    "color": "#C0504D"
+   },
+   {
+    "name": "Network",
+    "color": "#4F8A4B"
+   },
+   {
+    "name": "Legal",
+    "color": "#B8860B"
+   },
+   {
+    "name": "Email",
+    "color": "#6B4C9A"
+   },
+   {
+    "name": "Access",
+    "color": "#2A9D8F"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Billing": "#1F4E79",
+   "Security": "#C0504D",
+   "Network": "#4F8A4B",
+   "Legal": "#B8860B",
+   "Email": "#6B4C9A",
+   "Access": "#2A9D8F"
+  },
+  "width": 700,
+  "height": 440,
+  "plot_box": [
+   174,
+   53,
+   540,
+   418
+  ]
+ }
+}

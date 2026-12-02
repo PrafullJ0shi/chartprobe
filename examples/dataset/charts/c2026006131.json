@@ -1,0 +1,81 @@
+{
+ "spec": {
+  "id": "c2026006131",
+  "chart_type": "line",
+  "difficulty": "easy",
+  "title": "Library loans by genre",
+  "unit": "loans",
+  "x_name": "year",
+  "categories": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     417,
+     260,
+     467,
+     323,
+     192,
+     70
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans",
+   "font_size": 10,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006131
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 6,
+  "series": [
+   {
+    "name": "value",
+    "color": "#8D5A3B"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0.0,
+   "max": 600.0
+  },
+  "width": 576,
+  "height": 378,
+  "plot_box": [
+   63,
+   45,
+   559,
+   314
+  ]
+ }
+}

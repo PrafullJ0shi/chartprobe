@@ -1,0 +1,93 @@
+{
+ "spec": {
+  "id": "c2026006089",
+  "chart_type": "bar",
+  "difficulty": "hard",
+  "title": "Monthly rainfall",
+  "unit": "mm",
+  "x_name": "month",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr",
+   "May",
+   "Jun",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     88,
+     142,
+     156,
+     129,
+     34,
+     61,
+     21,
+     102,
+     169,
+     115,
+     75,
+     48
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628"
+   ],
+   "background": "#EEF2F6",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Serif",
+   "font_size": 9,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006089
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 12,
+  "series": [
+   {
+    "name": "value",
+    "color": "#F781BF"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 200.0
+  },
+  "width": 704,
+  "height": 462,
+  "plot_box": [
+   77,
+   55,
+   683,
+   323
+  ]
+ }
+}

@@ -1,0 +1,99 @@
+{
+ "spec": {
+  "id": "c2026006129",
+  "chart_type": "grouped_bar",
+  "difficulty": "medium",
+  "title": "Quarterly revenue",
+  "unit": "thousand dollars",
+  "x_name": "quarter",
+  "categories": [
+   "Q1",
+   "Q2",
+   "Q3",
+   "Q4",
+   "Q5",
+   "Q6",
+   "Q7"
+  ],
+  "series": [
+   {
+    "name": "Store",
+    "values": [
+     150,
+     138,
+     217,
+     229,
+     185,
+     39,
+     129
+    ]
+   },
+   {
+    "name": "Online",
+    "values": [
+     108,
+     133,
+     55,
+     208,
+     89,
+     169,
+     116
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#17BECF",
+    "#E41A1C",
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628",
+    "#F781BF"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 9,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006129
+ },
+ "meta": {
+  "chart_type": "grouped_bar",
+  "n": 7,
+  "series": [
+   {
+    "name": "Store",
+    "color": "#17BECF"
+   },
+   {
+    "name": "Online",
+    "color": "#E41A1C"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 300.0
+  },
+  "width": 770,
+  "height": 484,
+  "plot_box": [
+   85,
+   58,
+   747,
+   363
+  ]
+ }
+}

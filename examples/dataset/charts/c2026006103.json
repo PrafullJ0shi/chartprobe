@@ -1,0 +1,91 @@
+{
+ "spec": {
+  "id": "c2026006103",
+  "chart_type": "pie",
+  "difficulty": "easy",
+  "title": "Survey: favourite fruit",
+  "unit": "percent",
+  "x_name": "fruit",
+  "categories": [
+   "Plum",
+   "Cherry",
+   "Peach",
+   "Apple"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     4,
+     34,
+     45,
+     17
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442"
+   ],
+   "background": "#EEF2F6",
+   "grid": false,
+   "value_labels": true,
+   "font": "DejaVu Sans Mono",
+   "font_size": 10,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006103
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 4,
+  "series": [
+   {
+    "name": "Plum",
+    "color": "#000000"
+   },
+   {
+    "name": "Cherry",
+    "color": "#0072B2"
+   },
+   {
+    "name": "Peach",
+    "color": "#E69F00"
+   },
+   {
+    "name": "Apple",
+    "color": "#009E73"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Plum": "#000000",
+   "Cherry": "#0072B2",
+   "Peach": "#E69F00",
+   "Apple": "#009E73"
+  },
+  "width": 660,
+  "height": 506,
+  "plot_box": [
+   127,
+   61,
+   547,
+   481
+  ]
+ }
+}

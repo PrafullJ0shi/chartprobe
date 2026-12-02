@@ -1,0 +1,99 @@
+{
+ "spec": {
+  "id": "c2026006084",
+  "chart_type": "grouped_bar",
+  "difficulty": "hard",
+  "title": "Crop yield per hectare",
+  "unit": "tonnes",
+  "x_name": "crop",
+  "categories": [
+   "Maize",
+   "Cotton",
+   "Barley",
+   "Rice",
+   "Rye",
+   "Lentil",
+   "Oats"
+  ],
+  "series": [
+   {
+    "name": "Plan",
+    "values": [
+     1.6,
+     3.5,
+     2.6,
+     2.4,
+     1.9,
+     5.5,
+     5.9
+    ]
+   },
+   {
+    "name": "Actual",
+    "values": [
+     3.5,
+     2.0,
+     3.9,
+     5.7,
+     4.6,
+     2.8,
+     5.2
+    ]
+   }
+  ],
+  "decimals": 1,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628",
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 9,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006084
+ },
+ "meta": {
+  "chart_type": "grouped_bar",
+  "n": 7,
+  "series": [
+   {
+    "name": "Plan",
+    "color": "#377EB8"
+   },
+   {
+    "name": "Actual",
+    "color": "#4DAF4A"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 8.0
+  },
+  "width": 640,
+  "height": 420,
+  "plot_box": [
+   70,
+   50,
+   621,
+   315
+  ]
+ }
+}

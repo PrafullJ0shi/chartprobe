@@ -1,0 +1,81 @@
+{
+ "spec": {
+  "id": "c2026006092",
+  "chart_type": "line",
+  "difficulty": "easy",
+  "title": "Units sold per region",
+  "unit": "units",
+  "x_name": "year",
+  "categories": [
+   "2010",
+   "2011",
+   "2012",
+   "2013",
+   "2014",
+   "2015"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     69,
+     47,
+     80,
+     98,
+     86,
+     60
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "muted",
+   "colors": [
+    "#4C72B0",
+    "#DD8452",
+    "#55A868",
+    "#C44E52",
+    "#8172B3",
+    "#937860",
+    "#DA8BC3",
+    "#8C8C8C"
+   ],
+   "background": "#FFFFFF",
+   "grid": false,
+   "value_labels": false,
+   "font": "DejaVu Sans Mono",
+   "font_size": 12,
+   "figsize": [
+    7.4,
+    4.0
+   ],
+   "dpi": 100,
+   "spines": false,
+   "legend": "below"
+  },
+  "seed": 2026006092
+ },
+ "meta": {
+  "chart_type": "line",
+  "n": 6,
+  "series": [
+   {
+    "name": "value",
+    "color": "#4C72B0"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 20.0,
+   "max": 120.0
+  },
+  "width": 740,
+  "height": 400,
+  "plot_box": [
+   81,
+   48,
+   718,
+   332
+  ]
+ }
+}

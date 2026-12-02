@@ -1,0 +1,96 @@
+{
+ "spec": {
+  "id": "c2026006091",
+  "chart_type": "grouped_bar",
+  "difficulty": "easy",
+  "title": "Support tickets by team",
+  "unit": "tickets",
+  "x_name": "team",
+  "categories": [
+   "Payroll",
+   "Email",
+   "Legal",
+   "Sales",
+   "Billing",
+   "Data"
+  ],
+  "series": [
+   {
+    "name": "Store",
+    "values": [
+     283,
+     227,
+     80,
+     151,
+     190,
+     119
+    ]
+   },
+   {
+    "name": "Online",
+    "values": [
+     224,
+     194,
+     95,
+     262,
+     248,
+     274
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "bright",
+   "colors": [
+    "#377EB8",
+    "#4DAF4A",
+    "#984EA3",
+    "#FF7F00",
+    "#A65628",
+    "#F781BF",
+    "#17BECF",
+    "#E41A1C"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 11,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006091
+ },
+ "meta": {
+  "chart_type": "grouped_bar",
+  "n": 6,
+  "series": [
+   {
+    "name": "Store",
+    "color": "#377EB8"
+   },
+   {
+    "name": "Online",
+    "color": "#4DAF4A"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 400.0
+  },
+  "width": 704,
+  "height": 462,
+  "plot_box": [
+   77,
+   55,
+   683,
+   346
+  ]
+ }
+}

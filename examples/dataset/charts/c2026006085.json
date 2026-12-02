@@ -1,0 +1,77 @@
+{
+ "spec": {
+  "id": "c2026006085",
+  "chart_type": "bar",
+  "difficulty": "easy",
+  "title": "Survey: favourite fruit",
+  "unit": "votes",
+  "x_name": "fruit",
+  "categories": [
+   "Melon",
+   "Banana",
+   "Pear",
+   "Grape"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     48,
+     54,
+     32,
+     17
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Sans Mono",
+   "font_size": 9,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 110,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006085
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 4,
+  "series": [
+   {
+    "name": "value",
+    "color": "#4F8A4B"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 80.0
+  },
+  "width": 660,
+  "height": 506,
+  "plot_box": [
+   73,
+   61,
+   640,
+   420
+  ]
+ }
+}

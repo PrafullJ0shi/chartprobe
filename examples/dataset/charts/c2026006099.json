@@ -1,0 +1,79 @@
+{
+ "spec": {
+  "id": "c2026006099",
+  "chart_type": "hbar",
+  "difficulty": "medium",
+  "title": "Survey: favourite fruit",
+  "unit": "votes",
+  "x_name": "fruit",
+  "categories": [
+   "Mango",
+   "Apple",
+   "Pear",
+   "Grape",
+   "Kiwi"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     38,
+     71,
+     63,
+     46,
+     14
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442"
+   ],
+   "background": "#EEF2F6",
+   "grid": true,
+   "value_labels": true,
+   "font": "DejaVu Serif",
+   "font_size": 10,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006099
+ },
+ "meta": {
+  "chart_type": "hbar",
+  "n": 5,
+  "series": [
+   {
+    "name": "value",
+    "color": "#000000"
+   }
+  ],
+  "orientation": "horizontal",
+  "value_axis": {
+   "min": 0,
+   "max": 80.0
+  },
+  "width": 576,
+  "height": 378,
+  "plot_box": [
+   115,
+   45,
+   559,
+   314
+  ]
+ }
+}

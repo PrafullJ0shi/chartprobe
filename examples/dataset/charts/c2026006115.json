@@ -1,0 +1,85 @@
+{
+ "spec": {
+  "id": "c2026006115",
+  "chart_type": "bar",
+  "difficulty": "medium",
+  "title": "Energy use by appliance",
+  "unit": "kWh",
+  "x_name": "appliance",
+  "categories": [
+   "Washer",
+   "Cooker",
+   "Lights",
+   "Heater",
+   "Computer",
+   "Dryer",
+   "Fan",
+   "Fridge"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     25.7,
+     13.6,
+     15.3,
+     4.6,
+     7.8,
+     27.9,
+     17.0,
+     23.5
+    ]
+   }
+  ],
+  "decimals": 1,
+  "style": {
+   "palette": "cvd",
+   "colors": [
+    "#000000",
+    "#0072B2",
+    "#E69F00",
+    "#009E73",
+    "#CC79A7",
+    "#56B4E9",
+    "#D55E00",
+    "#F0E442"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans Mono",
+   "font_size": 10,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 100,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006115
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 8,
+  "series": [
+   {
+    "name": "value",
+    "color": "#000000"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 40.0
+  },
+  "width": 640,
+  "height": 420,
+  "plot_box": [
+   70,
+   50,
+   621,
+   294
+  ]
+ }
+}

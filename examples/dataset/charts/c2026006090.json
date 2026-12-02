@@ -1,0 +1,112 @@
+{
+ "spec": {
+  "id": "c2026006090",
+  "chart_type": "pie",
+  "difficulty": "hard",
+  "title": "Energy use by appliance",
+  "unit": "percent",
+  "x_name": "appliance",
+  "categories": [
+   "Lights",
+   "Pump",
+   "Washer",
+   "Heater",
+   "Kettle",
+   "Fridge",
+   "Cooker"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     8,
+     7,
+     16,
+     11,
+     11,
+     39,
+     8
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79",
+    "#C0504D",
+    "#4F8A4B"
+   ],
+   "background": "#F6F6F2",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Serif",
+   "font_size": 10,
+   "figsize": [
+    6.4,
+    4.2
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006090
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 7,
+  "series": [
+   {
+    "name": "Lights",
+    "color": "#B8860B"
+   },
+   {
+    "name": "Pump",
+    "color": "#6B4C9A"
+   },
+   {
+    "name": "Washer",
+    "color": "#2A9D8F"
+   },
+   {
+    "name": "Heater",
+    "color": "#8D5A3B"
+   },
+   {
+    "name": "Kettle",
+    "color": "#5A6B7B"
+   },
+   {
+    "name": "Fridge",
+    "color": "#1F4E79"
+   },
+   {
+    "name": "Cooker",
+    "color": "#C0504D"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Lights": "#B8860B",
+   "Pump": "#6B4C9A",
+   "Washer": "#2A9D8F",
+   "Heater": "#8D5A3B",
+   "Kettle": "#5A6B7B",
+   "Fridge": "#1F4E79",
+   "Cooker": "#C0504D"
+  },
+  "width": 576,
+  "height": 378,
+  "plot_box": [
+   137,
+   45,
+   451,
+   359
+  ]
+ }
+}

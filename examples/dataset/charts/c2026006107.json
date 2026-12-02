@@ -1,0 +1,89 @@
+{
+ "spec": {
+  "id": "c2026006107",
+  "chart_type": "bar",
+  "difficulty": "hard",
+  "title": "Units sold per region",
+  "unit": "units",
+  "x_name": "region",
+  "categories": [
+   "Island",
+   "North",
+   "Highland",
+   "Harbor",
+   "Plains",
+   "South",
+   "East",
+   "Central",
+   "West",
+   "Coastal"
+  ],
+  "series": [
+   {
+    "name": "value",
+    "values": [
+     17,
+     28,
+     98,
+     32,
+     111,
+     126,
+     120,
+     116,
+     38,
+     47
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "ink",
+   "colors": [
+    "#C0504D",
+    "#4F8A4B",
+    "#B8860B",
+    "#6B4C9A",
+    "#2A9D8F",
+    "#8D5A3B",
+    "#5A6B7B",
+    "#1F4E79"
+   ],
+   "background": "#EEF2F6",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans",
+   "font_size": 11,
+   "figsize": [
+    6.0,
+    4.6
+   ],
+   "dpi": 100,
+   "spines": false,
+   "legend": "below"
+  },
+  "seed": 2026006107
+ },
+ "meta": {
+  "chart_type": "bar",
+  "n": 10,
+  "series": [
+   {
+    "name": "value",
+    "color": "#C0504D"
+   }
+  ],
+  "orientation": "vertical",
+  "value_axis": {
+   "min": 0,
+   "max": 150.0
+  },
+  "width": 600,
+  "height": 460,
+  "plot_box": [
+   66,
+   55,
+   582,
+   322
+  ]
+ }
+}

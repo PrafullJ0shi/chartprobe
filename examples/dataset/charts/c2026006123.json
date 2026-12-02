@@ -1,0 +1,91 @@
+{
+ "spec": {
+  "id": "c2026006123",
+  "chart_type": "pie",
+  "difficulty": "medium",
+  "title": "Monthly rainfall",
+  "unit": "percent",
+  "x_name": "month",
+  "categories": [
+   "Jan",
+   "Feb",
+   "Mar",
+   "Apr"
+  ],
+  "series": [
+   {
+    "name": "share",
+    "values": [
+     16,
+     33,
+     45,
+     6
+    ]
+   }
+  ],
+  "decimals": 0,
+  "style": {
+   "palette": "muted",
+   "colors": [
+    "#8172B3",
+    "#937860",
+    "#DA8BC3",
+    "#8C8C8C",
+    "#4C72B0",
+    "#DD8452",
+    "#55A868",
+    "#C44E52"
+   ],
+   "background": "#FFFFFF",
+   "grid": true,
+   "value_labels": false,
+   "font": "DejaVu Sans Mono",
+   "font_size": 9,
+   "figsize": [
+    7.0,
+    4.4
+   ],
+   "dpi": 90,
+   "spines": true,
+   "legend": "below"
+  },
+  "seed": 2026006123
+ },
+ "meta": {
+  "chart_type": "pie",
+  "n": 4,
+  "series": [
+   {
+    "name": "Jan",
+    "color": "#8172B3"
+   },
+   {
+    "name": "Feb",
+    "color": "#937860"
+   },
+   {
+    "name": "Mar",
+    "color": "#DA8BC3"
+   },
+   {
+    "name": "Apr",
+    "color": "#8C8C8C"
+   }
+  ],
+  "orientation": "none",
+  "category_colors": {
+   "Jan": "#8172B3",
+   "Feb": "#937860",
+   "Mar": "#DA8BC3",
+   "Apr": "#8C8C8C"
+  },
+  "width": 630,
+  "height": 396,
+  "plot_box": [
+   157,
+   48,
+   486,
+   376
+  ]
+ }
+}

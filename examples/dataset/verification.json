@@ -1,0 +1,25 @@
+{
+ "charts_sampled": 60,
+ "charts_kept": 59,
+ "questions_written": 118,
+ "questions_verified": 118,
+ "questions_rejected_disagreement": 0,
+ "charts_rejected_measurement": 1,
+ "charts_without_question": 0,
+ "agreement_rate": 1.0,
+ "rejected": [
+  {
+   "chart": "c2026006096",
+   "chart_type": "line",
+   "reason": "measurement failed: series Indoor: no line pixels at point 0"
+  }
+ ],
+ "mutation_test": {
+  "corrupted_answers_tested": 118,
+  "rejected": 118,
+  "wrongly_accepted": 0,
+  "true_answers_accepted": 118,
+  "true_answers_rejected": 0,
+  "catch_rate": 1.0
+ }
+}
