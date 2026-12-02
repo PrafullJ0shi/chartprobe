@@ -1,0 +1,57 @@
+{
+  "accent": "#2F5D50",
+  "display": "Gabarito",
+  "text": "Atkinson Hyperlegible",
+  "mono": "IBM Plex Mono",
+  "foot": "chartprobe  \u00b7  visual task factory",
+  "slides": [
+    {
+      "title": "chartprobe",
+      "body": "Synthetic charts, questions whose answers are confirmed by measuring the image pixels, and a scoring harness that shows where a vision model fails. Python, offline, no API key.",
+      "seconds": 9
+    },
+    {
+      "title": "The problem",
+      "body": "A wrong answer key quietly ruins a chart benchmark. Making questions is cheap. Knowing that every answer matches the picture the model sees is the hard part.",
+      "seconds": 9
+    },
+    {
+      "title": "A task",
+      "body": "The chart is drawn from a seed. The question is written only if its answer is clear: which appliance has the second-highest value? The gold answer comes from the data: Washer.",
+      "image": "/workspace/earning/new-start/chartprobe/docs/gallery/c2026006083.png",
+      "seconds": 10,
+      "max_h": 430
+    },
+    {
+      "title": "The independent check",
+      "body": "A second program reads only the PNG: bar lengths, wedge areas, line heights. It answers the same question. A task is kept only if both answers agree.",
+      "seconds": 10
+    },
+    {
+      "title": "Run it",
+      "body": "600 charts, 1190 questions. Every one confirmed. Every deliberately wrong answer rejected. 5 charts dropped because they could not be measured.",
+      "cmd": "python -m chartprobe generate --n 600 --seed 1",
+      "output": "charts kept 595/600, tasks 1190, agreement 1.0, mutation catch rate 1.0",
+      "seconds": 11
+    },
+    {
+      "title": "Where models fail",
+      "body": "The harness breaks results down by chart type, question type and difficulty. Two measurement programs show the split: one ranks bars but cannot read the scale, the other reads the scale but not printed digits.",
+      "cmd": "python -m chartprobe compare --data dataset",
+      "output": "random 21.4%   first 21.2%   pixel-ordinal 64.5%   pixel 93.0%   oracle 100%",
+      "seconds": 13
+    },
+    {
+      "title": "Tests",
+      "body": "Seeded repeatability, hand-computed answers, pixel accuracy for every chart type, tampered answers, scoring, and the model adapter against a local stand-in server.",
+      "cmd": "python -m unittest discover -s tests",
+      "output": "Ran 23 tests   OK",
+      "seconds": 9
+    },
+    {
+      "title": "Honest limits",
+      "body": "No real vision model has been scored yet. All charts come from one renderer. Labelled exact numbers are verified only to measurement precision. Built with AI-assisted coding.",
+      "seconds": 11
+    }
+  ]
+}

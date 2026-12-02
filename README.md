@@ -173,6 +173,7 @@ ci/tests.yml              GitHub Actions workflow (copy to .github/workflows to 
 - All charts come from one renderer. A model that learned matplotlib's look has an advantage.
 - Verification precision is about 0.5% of the axis range; finer questions are not asked.
 - Labelled exact-number answers are verified only to measurement precision.
+- `verify` also checks image hashes. Hashes depend on the matplotlib version, so a dataset made with another version can report hash mismatches even when every answer still agrees.
 - The two halves of the check share the small function that answers a question from values. It is
   tested separately against hand-computed answers. What is independent is the source of the data.
 
