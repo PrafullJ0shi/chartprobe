@@ -154,6 +154,7 @@ examples/dataset/         118 sample tasks (images, tasks.jsonl, reports)
 examples/results/         baseline reports on the sample
 docs/                     gallery page, method, results, roadmap
 tests/test_core.py        23 tests
+ci/tests.yml              GitHub Actions workflow (copy to .github/workflows to enable)
 ```
 
 ## Documentation
