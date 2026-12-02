@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>chartprobe: synthetic chart questions with verified answers</title>
+  <!-- seo -->
+  <meta name="description" content="Visual task factory in Python: synthetic charts, questions whose answers are confirmed by measuring the pixels, and a scoring harness that shows where vision models fail. Offline, no API key.">
+  <meta name="author" content="Prafull Joshi">
+  <link rel="canonical" href="https://prafullj0shi.github.io/chartprobe/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="chartprobe">
+  <meta property="og:title" content="chartprobe: synthetic chart questions with verified answers">
+  <meta property="og:description" content="Visual task factory in Python: synthetic charts, questions whose answers are confirmed by measuring the pixels, and a scoring harness that shows where vision models fail. Offline, no API key.">
+  <meta property="og:url" content="https://prafullj0shi.github.io/chartprobe/">
+  <meta property="og:image" content="https://prafullj0shi.github.io/chartprobe/assets/social-preview.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="chartprobe: synthetic chart questions with verified answers">
+  <meta name="twitter:description" content="Visual task factory in Python: synthetic charts, questions whose answers are confirmed by measuring the pixels, and a scoring harness that shows where vision models fail. Offline, no API key.">
+  <meta name="twitter:image" content="https://prafullj0shi.github.io/chartprobe/assets/social-preview.png">
+  <!-- /seo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gabarito:wght@600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <h1><span></span>chartprobe</h1>
+  <p class="lede">A pipeline that draws synthetic charts, writes questions about them, and keeps a question only if its answer is confirmed by measuring the image pixels. It includes a harness that scores any vision model and shows where it succeeds and fails. This page shows a sample of the 118 tasks in <code>examples/dataset</code>.</p>
+  <p class="links"><a href="https://github.com/PrafullJ0shi/chartprobe">Source on GitHub</a> · <a href="https://github.com/PrafullJ0shi/chartprobe/blob/main/docs/METHOD.md">Method</a> · <a href="https://github.com/PrafullJ0shi/chartprobe/blob/main/docs/RESULTS.md">Results</a></p>
+
+  <section>
+    <h2>Sample tasks</h2>
+    <div class="gallery">
+<figure>
+  <img src="gallery/c2026006078.png" alt="line chart" loading="lazy">
+  <figcaption><span class="tag">line</span><span class="tag">easy</span><span class="tag">biggest_drop</span>
+  <p class="q">Between which two consecutive days does the value fall the most? Answer in the form &#x27;A to B&#x27;.</p>
+  <p class="a">Answer: <b>Tue to Wed</b><br><span class="mut">Measured from pixels: Tue to Wed</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006079.png" alt="hbar chart" loading="lazy">
+  <figcaption><span class="tag">hbar</span><span class="tag">hard</span><span class="tag">compare</span>
+  <p class="q">Is the value for Tue higher than the value for Sun? Answer yes or no.</p>
+  <p class="a">Answer: <b>yes</b><br><span class="mut">Measured from pixels: yes</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006080.png" alt="bar chart" loading="lazy">
+  <figcaption><span class="tag">bar</span><span class="tag">medium</span><span class="tag">compare</span>
+  <p class="q">Is the value for Q5 higher than the value for Q7? Answer yes or no.</p>
+  <p class="a">Answer: <b>no</b><br><span class="mut">Measured from pixels: no</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006081.png" alt="bar chart" loading="lazy">
+  <figcaption><span class="tag">bar</span><span class="tag">easy</span><span class="tag">value</span>
+  <p class="q">What is the value for Q2, in thousand dollars? Answer with a number only.</p>
+  <p class="a">Answer: <b>238</b><br><span class="mut">Measured from pixels: 235.45</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006082.png" alt="hbar chart" loading="lazy">
+  <figcaption><span class="tag">hbar</span><span class="tag">hard</span><span class="tag">value</span>
+  <p class="q">What is the value for Sales, in tickets? Answer with a number only.</p>
+  <p class="a">Answer: <b>140</b><br><span class="mut">Measured from pixels: 137.45</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006083.png" alt="hbar chart" loading="lazy">
+  <figcaption><span class="tag">hbar</span><span class="tag">hard</span><span class="tag">second_max</span>
+  <p class="q">Which appliance has the second-highest value? Answer with the appliance name only.</p>
+  <p class="a">Answer: <b>Washer</b><br><span class="mut">Measured from pixels: Washer</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006084.png" alt="grouped_bar chart" loading="lazy">
+  <figcaption><span class="tag">grouped_bar</span><span class="tag">hard</span><span class="tag">series_compare</span>
+  <p class="q">For Oats, which series is higher? Answer with the series name only.</p>
+  <p class="a">Answer: <b>Plan</b><br><span class="mut">Measured from pixels: Plan</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006086.png" alt="pie chart" loading="lazy">
+  <figcaption><span class="tag">pie</span><span class="tag">hard</span><span class="tag">second_max</span>
+  <p class="q">Which genre has the second-largest share? Answer with the genre name only.</p>
+  <p class="a">Answer: <b>Maths</b><br><span class="mut">Measured from pixels: Maths</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006087.png" alt="pie chart" loading="lazy">
+  <figcaption><span class="tag">pie</span><span class="tag">hard</span><span class="tag">compare</span>
+  <p class="q">Is the share for Mon higher than the share for Wed? Answer yes or no.</p>
+  <p class="a">Answer: <b>yes</b><br><span class="mut">Measured from pixels: yes</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006088.png" alt="line chart" loading="lazy">
+  <figcaption><span class="tag">line</span><span class="tag">easy</span><span class="tag">argmin</span>
+  <p class="q">At which year is the value lowest? Answer with the year name only.</p>
+  <p class="a">Answer: <b>2012</b><br><span class="mut">Measured from pixels: 2012</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006089.png" alt="bar chart" loading="lazy">
+  <figcaption><span class="tag">bar</span><span class="tag">hard</span><span class="tag">argmax</span>
+  <p class="q">Which month has the highest value? Answer with the month name only.</p>
+  <p class="a">Answer: <b>Sep</b><br><span class="mut">Measured from pixels: Sep</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006091.png" alt="grouped_bar chart" loading="lazy">
+  <figcaption><span class="tag">grouped_bar</span><span class="tag">easy</span><span class="tag">argmin</span>
+  <p class="q">Which team has the lowest value in series &#x27;Online&#x27;? Answer with the team name only.</p>
+  <p class="a">Answer: <b>Legal</b><br><span class="mut">Measured from pixels: Legal</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006092.png" alt="line chart" loading="lazy">
+  <figcaption><span class="tag">line</span><span class="tag">easy</span><span class="tag">value</span>
+  <p class="q">What is the value for 2013, in units? Answer with a number only.</p>
+  <p class="a">Answer: <b>98</b><br><span class="mut">Measured from pixels: 97.99</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006100.png" alt="pie chart" loading="lazy">
+  <figcaption><span class="tag">pie</span><span class="tag">hard</span><span class="tag">argmax</span>
+  <p class="q">Which quarter has the largest share? Answer with the quarter name only.</p>
+  <p class="a">Answer: <b>Q1</b><br><span class="mut">Measured from pixels: Q1</span></p></figcaption>
+</figure>
+<figure>
+  <img src="gallery/c2026006104.png" alt="grouped_bar chart" loading="lazy">
+  <figcaption><span class="tag">grouped_bar</span><span class="tag">easy</span><span class="tag">difference</span>
+  <p class="q">By how many kWh is the value for Cooker higher than for Lights in series &#x27;Year A&#x27;? Answer with a number only.</p>
+  <p class="a">Answer: <b>43</b><br><span class="mut">Measured from pixels: 42.76</span></p></figcaption>
+</figure>
+    </div>
+    <p class="note">The answer is computed from the data the chart was drawn from. The check measures the image only, using the plot rectangle, the visible axis range and the series colours, never the data.</p>
+  </section>
+
+  <section>
+    <h2>Checks on this sample</h2>
+    <div class="wrap"><table>
+      <tr><th>Charts sampled</th><td>60</td></tr>
+      <tr><th>Charts kept</th><td>59</td></tr>
+      <tr><th>Questions written</th><td>118</td></tr>
+      <tr><th>Confirmed by the pixel measurement</th><td>118</td></tr>
+      <tr><th>Charts dropped because they could not be measured</th><td>1</td></tr>
+      <tr><th>Wrong answers the check caught (of 118 tried)</th><td>118</td></tr>
+    </table></div>
+  </section>
+
+  <section>
+    <h2>Baselines on this sample</h2>
+    <div class="wrap"><table>
+      <tr><th>Model</th><th>Overall</th><th>Bar charts</th><th>Line</th><th>Pie</th></tr>
+      <tr><td>random</td><td>26.3%</td><td>25%</td><td>34%</td><td>18%</td></tr>
+<tr><td>first</td><td>15.3%</td><td>14%</td><td>19%</td><td>14%</td></tr>
+<tr><td>pixel-ordinal</td><td>69.5%</td><td>61%</td><td>66%</td><td>100%</td></tr>
+<tr><td>pixel</td><td>94.1%</td><td>89%</td><td>100%</td><td>100%</td></tr>
+<tr><td>oracle</td><td>100.0%</td><td>100%</td><td>100%</td><td>100%</td></tr>
+    </table></div>
+    <p class="note"><b>random</b> and <b>first</b> guess. <b>pixel</b> and <b>pixel-ordinal</b> are measurement programs, not learned models: they show the tasks can be answered from the image, and where reading printed numbers is needed. <b>oracle</b> returns the stored answer. Plug in a real vision model with the <code>openai</code> adapter (your own key).</p>
+  </section>
+
+  <footer>Built with AI-assisted coding. MIT licence. Charts are synthetic.</footer>
+</main>
+</body>
+</html>

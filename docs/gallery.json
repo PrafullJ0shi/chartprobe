@@ -1,0 +1,107 @@
+[
+ {
+  "task_id": "c2026006078-q0",
+  "chart_type": "line",
+  "qtype": "biggest_drop",
+  "question": "Between which two consecutive days does the value fall the most? Answer in the form 'A to B'.",
+  "gold": "Tue to Wed"
+ },
+ {
+  "task_id": "c2026006079-q0",
+  "chart_type": "hbar",
+  "qtype": "compare",
+  "question": "Is the value for Tue higher than the value for Sun? Answer yes or no.",
+  "gold": "yes"
+ },
+ {
+  "task_id": "c2026006080-q0",
+  "chart_type": "bar",
+  "qtype": "compare",
+  "question": "Is the value for Q5 higher than the value for Q7? Answer yes or no.",
+  "gold": "no"
+ },
+ {
+  "task_id": "c2026006081-q0",
+  "chart_type": "bar",
+  "qtype": "value",
+  "question": "What is the value for Q2, in thousand dollars? Answer with a number only.",
+  "gold": 238
+ },
+ {
+  "task_id": "c2026006082-q1",
+  "chart_type": "hbar",
+  "qtype": "value",
+  "question": "What is the value for Sales, in tickets? Answer with a number only.",
+  "gold": 140
+ },
+ {
+  "task_id": "c2026006083-q0",
+  "chart_type": "hbar",
+  "qtype": "second_max",
+  "question": "Which appliance has the second-highest value? Answer with the appliance name only.",
+  "gold": "Washer"
+ },
+ {
+  "task_id": "c2026006084-q0",
+  "chart_type": "grouped_bar",
+  "qtype": "series_compare",
+  "question": "For Oats, which series is higher? Answer with the series name only.",
+  "gold": "Plan"
+ },
+ {
+  "task_id": "c2026006086-q0",
+  "chart_type": "pie",
+  "qtype": "second_max",
+  "question": "Which genre has the second-largest share? Answer with the genre name only.",
+  "gold": "Maths"
+ },
+ {
+  "task_id": "c2026006087-q0",
+  "chart_type": "pie",
+  "qtype": "compare",
+  "question": "Is the share for Mon higher than the share for Wed? Answer yes or no.",
+  "gold": "yes"
+ },
+ {
+  "task_id": "c2026006088-q0",
+  "chart_type": "line",
+  "qtype": "argmin",
+  "question": "At which year is the value lowest? Answer with the year name only.",
+  "gold": "2012"
+ },
+ {
+  "task_id": "c2026006089-q0",
+  "chart_type": "bar",
+  "qtype": "argmax",
+  "question": "Which month has the highest value? Answer with the month name only.",
+  "gold": "Sep"
+ },
+ {
+  "task_id": "c2026006091-q0",
+  "chart_type": "grouped_bar",
+  "qtype": "argmin",
+  "question": "Which team has the lowest value in series 'Online'? Answer with the team name only.",
+  "gold": "Legal"
+ },
+ {
+  "task_id": "c2026006092-q0",
+  "chart_type": "line",
+  "qtype": "value",
+  "question": "What is the value for 2013, in units? Answer with a number only.",
+  "gold": 98
+ },
+ {
+  "task_id": "c2026006100-q0",
+  "chart_type": "pie",
+  "qtype": "argmax",
+  "question": "Which quarter has the largest share? Answer with the quarter name only.",
+  "gold": "Q1"
+ },
+ {
+  "task_id": "c2026006104-q0",
+  "chart_type": "grouped_bar",
+  "qtype": "difference",
+  "question": "By how many kWh is the value for Cooker higher than for Lights in series 'Year A'? Answer with a number only.",
+  "gold": 43
+ }
+]
